@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nâng cấp súng</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* ===== Navbar ===== */
+      .navbar {
+        padding: 10px 20px;
+      }
+
+      /* Canh menu sát trái */
+      .navbar .container {
+        justify-content: flex-start !important;
+      }
+
+      .navbar-brand {
+        font-weight: bold;
+        color: #0d6efd !important;
+        margin-right: 30px;
+      }
+
+      .navbar-nav {
+        display: flex;
+        gap: 20px;
+      }
+
+      .navbar-nav .nav-link {
+        color: #333 !important;
+        font-weight: 500;
+        transition: 0.2s;
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #0d6efd !important;
+      }
+
+      .navbar-nav .nav-link.active {
+        color: #0d6efd !important;
+        font-weight: 600;
+        border-bottom: 2px solid #0d6efd;
+      }
+
+      /* ===== Main content ===== */
+      .main-content {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      /* ===== Footer ===== */
+      .footer-icons {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      /* ===== Responsive ===== */
+      @media (max-width: 992px) {
+        .navbar .container {
+          justify-content: space-between !important;
+        }
+
+        .navbar-nav {
+          gap: 0;
+        }
+
+        .navbar-nav .nav-link {
+          text-align: center;
+          padding: 10px 0;
+          border-bottom: 1px solid #eee;
+        }
+
+        .navbar-nav .nav-link.active {
+          background-color: #e9f3ff;
+          border-radius: 6px;
+          border-bottom: none;
+        }
+
+        .main-content {
+          padding: 0 15px;
+        }
+
+        .footer-icons span {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="sanpham.html">Shop FF VN</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="sanpham.html">Trang chủ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="accff.html">Acc Free Fire</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="napkc.html">Nạp kim cương</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="caythue.html">Dịch vụ cày thuê</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="updgun.html">Nâng cấp súng</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Nội dung -->
+    <div class="container main-content mt-4">
+      <div class="card p-4 shadow-sm">
+        <h2 class="title text-center mb-3 text-primary fw-bold">
+          Nâng cấp súng
+        </h2>
+        <form id="updGunForm">
+          <div class="mb-3">
+            <label for="userId" class="form-label">Nhập ID game</label>
+            <input
+              type="text"
+              id="userId"
+              class="form-control"
+              maxlength="9"
+              placeholder="Nhập ID Free Fire..."
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <label for="level" class="form-label">Chọn level</label>
+            <select id="level" class="form-select" required>
+              <option value="50000">Level 2 - 50.000 đ</option>
+              <option value="100000">Level 3 - 100.000 đ</option>
+              <option value="150000">Level 4 - 150.000 đ</option>
+              <option value="200000">Level 5 - 200.000 đ</option>
+              <option value="250000">Level 6 - 250.000 đ</option>
+              <option value="300000">Level 7 - 300.000 đ</option>
+              <option value="400000">Full Level 7 - 400.000 đ</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Thành tiền</label>
+            <input type="text" id="giatien" class="form-control" readonly />
+          </div>
+          <button type="submit" class="btn btn-primary w-100">
+            Nâng cấp ngay
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer bg-light py-3 mt-4 shadow-sm">
+      <div class="container text-center">
+        <div class="footer-icons">
+          <span>✅ An toàn</span>
+          <span>✅ Uy tín</span>
+          <span>✅ Nhanh chóng</span>
+          <span>✅ Tiện lợi</span>
+        </div>
+        <p class="mt-2 mb-0 text-muted">
+          © 2025 Shop FF VN - All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const level = document.getElementById("level");
+      const giatien = document.getElementById("giatien");
+
+      level.addEventListener("change", () => {
+        giatien.value = parseInt(level.value).toLocaleString("vi-VN") + " đ";
+      });
+
+      document.getElementById("updGunForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const userId = document.getElementById("userId").value.trim();
+        if (!userId) {
+          alert("Vui lòng nhập ID game!");
+          return;
+        }
+
+        alert(
+          "ID: " +
+            userId +
+            "\nBạn đã chọn: " +
+            level.options[level.selectedIndex].text +
+            "\nThành tiền: " +
+            giatien.value
+        );
+
+        // Hiển thị thông báo nâng cấp thành công
+        setTimeout(() => {
+          alert("✅ Nâng cấp thành công! Cảm ơn bạn đã sử dụng dịch vụ 💎");
+        }, 300);
+      });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

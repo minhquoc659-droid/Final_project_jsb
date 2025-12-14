@@ -1,0 +1,63 @@
+/* Sản phẩm */
+.product-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-body {
+  padding: 10px;
+  text-align: center;
+}
+
+.product-body h6 {
+  font-weight: 600;
+  color: #dc3545;
+}
+
+.discount {
+  color: #fff;
+  background-color: #dc3545;
+  padding: 3px 8px;
+  border-radius: 6px;
+  display: inline-block;
+  font-size: 13px;
+}
+
+/* Footer */
+footer {
+  font-size: 14px;
+}
+
+/* Responsive tinh chỉnh */
+@media (max-width: 768px) {
+  .product-card img {
+    height: 180px;
+  }
+
+  .navbar-brand {
+    font-size: 18px;
+  }
+
+  .product-body h6 {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .product-card img {
+    height: 160px;
+  }
+}

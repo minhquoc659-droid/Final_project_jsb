@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danh sách Acc Free Fire</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="accff.css" />
+
+    <style>
+      /* ======= Responsive cải thiện ======= */
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f7f9fb;
+      }
+
+      .product-card img {
+        object-fit: cover;
+        height: 180px;
+      }
+
+      .product-card {
+        border-radius: 12px;
+        transition: all 0.25s ease;
+      }
+
+      .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+      }
+
+      footer {
+        background-color: #f8f9fa;
+        font-size: 0.95rem;
+      }
+
+      @media (max-width: 992px) {
+        .navbar-nav {
+          text-align: center;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .product-card img {
+          height: 160px;
+        }
+        h2 {
+          font-size: 1.3rem;
+        }
+        .card-title {
+          font-size: 1rem;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .product-card img {
+          height: 150px;
+        }
+        .price {
+          font-size: 0.9rem;
+        }
+        footer span {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold text-primary" href="sanpham.html"
+          >Shop FF VN</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="sanpham.html">Trang chủ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="accff.html">Acc Free Fire</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="napkc.html">Nạp kim cương</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="caythue.html">Dịch vụ cày thuê</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="updgun.html">Mua súng 7 đá</a>
+            </li>
+          </ul>
+
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Tài khoản
+              </a>
+              <ul
+                class="dropdown-menu dropdown-menu-end"
+                aria-labelledby="navbarDropdown"
+              >
+                <li>
+                  <a class="dropdown-item" href="dangnhap.html">Đăng nhập</a>
+                </li>
+                <li><a class="dropdown-item" href="dangky.html">Đăng ký</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="napthe.html">Nạp thẻ</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Nội dung danh sách acc -->
+    <div class="container mt-4">
+      <h2 class="text-center mb-4">Danh sách Acc Free Fire</h2>
+      <div class="row">
+        <!-- Product 1 -->
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <img
+              src="../images/acc-ff-mien-phi-3.jpg"
+              class="card-img-top"
+              alt="Acc Free Fire 1"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Acc Free Fire #1</h5>
+              <p class="card-text">
+                Rank: Huyền thoại (CS&BR), skin nâng cấp level 4+, trang phục
+                hiếm.
+              </p>
+              <p class="price">Giá: <span>350.000đ</span></p>
+              <a href="#" class="btn btn-primary w-100 buy-btn">Mua ngay</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <img
+              src="../images/acc-ff-mien-phi-3.jpg"
+              class="card-img-top"
+              alt="Acc Free Fire 2"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Acc Free Fire #2</h5>
+              <p class="card-text">
+                Rank: Huyền thoại (CS&BR), skin nâng cấp level 4+, trang phục
+                hiếm.
+              </p>
+              <p class="price">Giá: <span>350.000đ</span></p>
+              <a href="#" class="btn btn-primary w-100 buy-btn">Mua ngay</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <img
+              src="../images/acc-ff-mien-phi-3.jpg"
+              class="card-img-top"
+              alt="Acc Free Fire 3"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Acc Free Fire #3</h5>
+              <p class="card-text">
+                Rank: Huyền thoại (CS&BR), skin nâng cấp level 4+, trang phục
+                hiếm.
+              </p>
+              <p class="price">Giá: <span>350.000đ</span></p>
+              <a href="#" class="btn btn-primary w-100 buy-btn">Mua ngay</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-4">
+          <div class="card product-card h-100 shadow-sm">
+            <img
+              src="../images/acc-ff-mien-phi-3.jpg"
+              class="card-img-top"
+              alt="Acc Free Fire 4"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Acc Free Fire #4</h5>
+              <p class="card-text">
+                Rank: Huyền thoại (CS&BR), skin nâng cấp level 4+, trang phục
+                hiếm.
+              </p>
+              <p class="price">Giá: <span>350.000đ</span></p>
+              <a href="#" class="btn btn-primary w-100 buy-btn">Mua ngay</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer bg-light py-3 mt-4 shadow-sm">
+      <div class="container text-center">
+        <div class="d-flex justify-content-center gap-4 flex-wrap">
+          <span>✅ An toàn</span>
+          <span>✅ Uy tín</span>
+          <span>✅ Nhanh chóng</span>
+          <span>✅ Tiện lợi</span>
+        </div>
+        <p class="mt-2 mb-0 text-muted">
+          © 2025 Shop FF VN - All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- ✅ Script thông báo mua thành công -->
+    <script>
+      // Lấy tất cả nút "Mua ngay"
+      const buyButtons = document.querySelectorAll(".buy-btn");
+
+      // Gắn sự kiện click cho từng nút
+      buyButtons.forEach((btn) => {
+        btn.addEventListener("click", (event) => {
+          event.preventDefault(); // Ngăn trình duyệt chuyển trang
+          alert("🎉 Mua hàng thành công! Cảm ơn bạn đã mua Acc Free Fire.");
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nạp thẻ</title>
+    <link rel="stylesheet" href="napthe.css" />
+  </head>
+  <body>
+    <div class="napthe-box">
+      <form action="">
+        <h2 class="signintext">_______Nạp thẻ_______</h2>
+
+        <p class="typecardtext">Chọn thẻ</p>
+        <select id="typecard">
+          <option value="">Viettel</option>
+          <option value="">Mobiphone</option>
+          <option value="">Vinaphone</option>
+          <option value="">Garena</option>
+        </select>
+
+        <p class="pricetext">Chọn mệnh giá (Chọn sai mất thẻ)</p>
+        <select id="price">
+          <option value="">10.000</option>
+          <option value="">20.000</option>
+          <option value="">50.000</option>
+          <option value="">100.000</option>
+          <option value="">200.000</option>
+          <option value="">500.000</option>
+          <option value="">1.000.000</option>
+        </select>
+
+        <input maxlength="10" type="text" placeholder="Mã thẻ" />
+        <input maxlength="10" type="text" placeholder="Mã serie" />
+        <input type="submit" value="Nạp thẻ" />
+      </form>
+    </div>
+  </body>
+</html>

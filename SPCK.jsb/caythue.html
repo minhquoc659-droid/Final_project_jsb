@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dịch vụ cày thuê</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="napkc.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold text-primary" href="sanpham.html">
+          Shop FF VN
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="sanpham.html">Trang chủ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="accff.html">Acc Free Fire</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="napkc.html">Nạp kim cương</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="caythue.html"
+                >Dịch vụ cày thuê</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="updgun.html">Nâng cấp súng</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Nội dung -->
+    <main class="container my-4">
+      <div class="card p-4 shadow-sm mx-auto" style="max-width: 500px">
+        <h2 class="text-center mb-4 fw-bold text-primary">Dịch vụ cày thuê</h2>
+
+        <form id="caythueForm">
+          <!-- ID -->
+          <div class="mb-3">
+            <label for="userId" class="form-label">Nhập ID game</label>
+            <input
+              type="text"
+              id="userId"
+              class="form-control"
+              maxlength="9"
+              placeholder="Nhập ID Free Fire..."
+              required
+            />
+          </div>
+
+          <!-- Sự kiện -->
+          <div class="mb-3">
+            <label for="event" class="form-label">Chọn sự kiện</label>
+            <select id="event" class="form-select" required>
+              <option value="100000">Sự kiện hiện tại - 100.000 đ</option>
+            </select>
+          </div>
+
+          <!-- Thành tiền -->
+          <div class="mb-3">
+            <label class="form-label">Thành tiền</label>
+            <input
+              type="text"
+              id="giatien"
+              class="form-control"
+              value="100.000 đ"
+              readonly
+            />
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Thuê ngay</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-light py-3 mt-4 shadow-sm">
+      <div class="container text-center">
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <span>✅ An toàn</span>
+          <span>✅ Uy tín</span>
+          <span>✅ Nhanh chóng</span>
+          <span>✅ Tiện lợi</span>
+        </div>
+        <p class="mt-2 mb-0 text-muted">
+          © 2025 Shop FF VN - All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Script -->
+    <script>
+      document.getElementById("caythueForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const userId = document.getElementById("userId").value.trim();
+        if (!userId) {
+          alert("Vui lòng nhập ID game!");
+          return;
+        }
+
+        alert(
+          "ID: " +
+            userId +
+            "\nBạn đã chọn: Sự kiện hiện tại" +
+            "\nThành tiền: 100.000 đ"
+        );
+
+        // Thông báo mua thành công
+        setTimeout(() => {
+          alert("✅ Thuê thành công! Cảm ơn bạn đã sử dụng dịch vụ 💎");
+        }, 300);
+      });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
